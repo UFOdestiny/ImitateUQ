@@ -1,0 +1,27 @@
+# Private code and paper
+/analysis/
+/baselines/
+/visualization/
+/docs/
+/notes/
+/latex/
+/backup/
+
+# Data, models and generated outputs (incl. symlinks)
+/datasets/
+/models
+/store
+/artifacts/
+/logs/
+*.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+.*_cache/
+
+# Local configuration and tools
+.env
+.venv/
+/.vscode/
+/.claude/
